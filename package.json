@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "preview:cloudflare": "vite build && npx wrangler dev",
     "deploy:cloudflare": "vite build && npx wrangler deploy",
-    "deploy:pages": "vite build && npx wrangler pages deploy dist --project-name=hoteltalk",
+    "deploy:pages": "vite build && npx wrangler pages deploy dist --project-name=hotel-web",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"
   },

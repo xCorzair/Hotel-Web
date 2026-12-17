@@ -3,8 +3,7 @@
 Website **HotelTalk** sudah dikonfigurasi untuk berjalan penuh di **Cloudflare** (SPA statis tanpa server backend, progres tersimpan di `localStorage` browser pengguna).
 
 File konfigurasi yang sudah disiapkan:
-- `wrangler.jsonc` — konfigurasi **Cloudflare Workers (Static Assets)** dengan `not_found_handling: "single-page-application"` ke folder `./dist`.
-- `public/_redirects` — fallback routing SPA (`/* /index.html 200`) untuk **Cloudflare Pages**.
+- `wrangler.jsonc` — konfigurasi **Cloudflare Workers (Static Assets)** dengan `not_found_handling: "single-page-application"` ke folder `./dist` (juga otomatis berfungsi sebagai SPA fallback).
 - `public/_headers` — header keamanan & cache aset statis (`/assets/*`).
 
 ---
