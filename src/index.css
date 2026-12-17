@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-navy-950: #0e1d2f;
+  --color-navy-900: #14283f;
+  --color-navy-800: #203c58;
+  --color-navy-700: #2d5174;
+  --color-cream-100: #f7f4ed;
+  --color-cream-200: #ede7da;
+  --color-paper: #fffefa;
+  --color-gold-500: #d7a84b;
+  --color-gold-600: #b8872c;
+  --color-gold-700: #875f17;
+  --color-ink: #203044;
+  --color-ink-muted: #526377;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream-100);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid #203c58;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Accessible subtle card elevation without clutter */
+@layer components {
+  .hotel-card {
+    background-color: #fffefa;
+    border: 1px solid rgba(20, 40, 63, 0.1);
+    box-shadow: 0 1px 2px rgba(20, 40, 63, 0.04);
+  }
+}
+
+/* 3D Flashcard flip helpers */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
